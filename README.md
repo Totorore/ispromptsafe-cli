@@ -17,7 +17,7 @@ Read [why it exists](https://ispromptsafe.com/about) and what it caught in the [
 pipx install git+https://github.com/Totorore/ispromptsafe-cli
 ```
 
-or `pip install git+https://github.com/Totorore/ispromptsafe-cli`. Python 3.8 or newer, no other dependencies. No account, no API key.
+or `uv tool install git+https://github.com/Totorore/ispromptsafe-cli`, or plain `pip install git+https://github.com/Totorore/ispromptsafe-cli`. Python 3.8 or newer, no other dependencies. No account, no API key.
 
 ## Use
 

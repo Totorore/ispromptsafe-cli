@@ -131,4 +131,4 @@ The questions live in `ispromptsafe/questions.py` and mirror the ones on the sit
 
 ## Licence
 
-MIT. Built by [Tore Friskopp](https://x.com/Totorore). Not a security product: it lowers the odds, it does not remove them.
+MIT. Built by [Tore Friskopp](https://torefx.com/). Not a security product: it lowers the odds, it does not remove them.
